@@ -1,0 +1,9 @@
+database:
+  connection_string: "sqlite:///data/output/integrated.db"
+
+sources:
+  excel: "data/source1.xlsx"
+  csv: "data/source2.csv"
+
+output:
+  cleaned_excel: "data/output/cleaned.xlsx"
